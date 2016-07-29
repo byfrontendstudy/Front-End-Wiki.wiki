@@ -12,5 +12,5 @@ Front End 개발시 필요한 정보 혹은 기타 정보를 정리하는 위키
 ## JS
 [Promise를 이해하는 배경지식](https://github.com/byfrontendstudy/Front-End-Wiki/wiki/Promise%EB%A5%BC-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-%EB%B0%B0%EA%B2%BD.)
 
-[[ECMA2015] Iterable과 Iterator](https://github.com/byfrontendstudy/Front-End-Wiki/wiki/Iterable%EA%B3%BC-Iterator)
+[[ECMA2015] Iterable과 Iterator](https://github.com/byfrontendstudy/Front-End-Wiki/wiki/%5BECMA2015%5D-Iterable%EA%B3%BC-Iterator)
 ## ETC
