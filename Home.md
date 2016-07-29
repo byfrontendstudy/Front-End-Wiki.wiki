@@ -10,5 +10,5 @@ Front End 개발시 필요한 정보 혹은 기타 정보를 정리하는 위키
 ## HTML / CSS
 
 ## JS
-[https://github.com/byfrontendstudy/Front-End-Wiki/wiki/Iterable%EA%B3%BC-Iterator](https://github.com/byfrontendstudy/Front-End-Wiki/wiki/Iterable%EA%B3%BC-Iterator)
+[[ECMA2015] Iterable과 Iterator](https://github.com/byfrontendstudy/Front-End-Wiki/wiki/Iterable%EA%B3%BC-Iterator)
 ## ETC
